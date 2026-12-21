@@ -2,6 +2,10 @@
 
 All notable changes to `spatie-laravel-schedule-monitor` will be documented in this file.
 
+## 0.1.8 - Unreleased
+
+- Require Package Tools >=0.1.10, <1.0, where `Package` takes a type, and build the provider as `Package<Config>`, so it compiles again and keeps an identity of its own beside other packages. Package Tools 0.1.10 needs Laravel Rust 0.3, which is the new minimum.
+
 ## 0.1.7 - 2026-12-09
 
 - Support Laravel Rust 0.3's native database API while retaining Laravel Rust 0.1 compatibility.
